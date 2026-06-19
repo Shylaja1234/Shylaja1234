@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Shylaja M 👋
 
-<!--
-**Shylaja1234/Shylaja1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BE in Information Science & Engineering
 
-Here are some ideas to get you started:
+💻 Full Stack Developer | AI & Cybersecurity Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+- AWS Cloud
+- Microsoft Azure
+- React.js
+- Cybersecurity
+
+## 🛠 Technical Skills
+- Python
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- Flask
+- Django
+- MySQL
+- PostgreSQL
+- MongoDB
+- AWS
+- Azure
+- Power BI
+
+## 📜 Certifications
+- AWS Certified Cloud Practitioner
+- Microsoft Azure Fundamentals (AZ-900)
+
+## 🚀 Projects
+- Airline Management System
+- Lung Cancer Detection using Deep Learning
+- Medicinal Plant Detection
+- Fake News Detection
+- Full Stack E-Commerce Application
+
+## 💼 Internship
+Software Development Intern at ConnectingBee Ventures
+
+## 📫 Contact
+📧 shylajagowdam@gmail.com
